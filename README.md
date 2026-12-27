@@ -14,10 +14,10 @@ The whole site is one file, `index.html`. It has no backend (no server code, no 
 |---|---|
 | **The room** | An animated pixel-art room. Clicking an object (laptop, terminal, pinboard, trophies, drums...) jumps to that part of the site. The drum kit plays a beat. |
 | **Intro** | My name over a "paint" effect that swirls when you move your cursor. |
-| **Work** | My projects (AI recon agent, OceanEmbed, Complaint Hub, PreClass), each with its own animated picture. |
+| **Work** | My projects (MediRoza black-box web pentest, LLM recon agent, OceanEmbed, Complaint Hub, PreClass), each with its own animated picture, plus smaller builds and research. |
 | **Experience** | My internships and roles, as cards on a daytime-sky background. |
 | **Skills** | A terminal that works (type `help` and press Enter) and skill-level meters. |
-| **Achievements** | Game-style badges for training, education and what I'm learning next. |
+| **Achievements** | Game-style badges for talks, programmes, training, education and what I'm working towards next. |
 | **About me** | My photo, a short bio and drum pads you can play. |
 | **Contact** | Email (with a copy button), LinkedIn, GitHub and resume. |
 
